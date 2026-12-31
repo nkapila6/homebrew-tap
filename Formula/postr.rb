@@ -4,23 +4,23 @@ class Postr < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nkapila6/postr/releases/download/v0.0.10/postr_darwin_arm64.tar.gz"
-      sha256 "9f6171f461009887eb50078c952844c9399c7f5f64a97290aac7f79d185a0965"
+      url "https://github.com/nkapila6/postr/releases/download/v0.0.11/postr_darwin_arm64.tar.gz"
+      sha256 "3039ce1cce58135c3406832d39d3bd39d959a2a42e713049ca6a4b633c366372"
     end
     on_intel do
-      url "https://github.com/nkapila6/postr/releases/download/v0.0.10/postr_darwin_amd64.tar.gz"
-      sha256 "f001a996b11284d76674fc3b2396ad2ef6ba4fe58c3aba265b074d6a7a0c3c8a"
+      url "https://github.com/nkapila6/postr/releases/download/v0.0.11/postr_darwin_amd64.tar.gz"
+      sha256 "b6b769743c309d2229fb55b39e7ccdbafd6f535dca97b47cedb55d7b3b5101b9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nkapila6/postr/releases/download/v0.0.10/postr_linux_arm64.tar.gz"
-      sha256 "c5231a0217b3e80c04dc3a95ede098a380e299013d2427f3c9636b82d3c5d5df"
+      url "https://github.com/nkapila6/postr/releases/download/v0.0.11/postr_linux_arm64.tar.gz"
+      sha256 "17a6af46677c604d9c92a13d59abcb9411410096df141457a914a400b9cc2263"
     end
     on_intel do
-      url "https://github.com/nkapila6/postr/releases/download/v0.0.10/postr_linux_amd64.tar.gz"
-      sha256 "0de242241a01fafc8fb0633fba7f3214c742d323d52a066a459c2eedc04dbb3f"
+      url "https://github.com/nkapila6/postr/releases/download/v0.0.11/postr_linux_amd64.tar.gz"
+      sha256 "b4b6a4718e0b0311304aa74c9f925eb5bf214d58f900a4b374a99f5bb1ae09ba"
     end
   end
 
